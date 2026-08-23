@@ -29,7 +29,7 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter:5.9.1'
 
     // This dependency is used by the application.
-    implementation 'com.google.guava:guava:31.1-jre' 
+    implementation 'com.google.guava:guava:33.6.0-jre' 
     //implementation 'javax.xml:jaxp-api:1.4.5'
     //implementation 'xerces:xercesImpl:2.12.0'
 
